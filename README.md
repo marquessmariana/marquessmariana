@@ -15,6 +15,17 @@ My professional experience spans customer retention, revenue analysis, forecasti
 Through my current projects, I bring together this business experience and technical skills in SQL, Python, Power BI and Excel to explore real-world challenges, identify opportunities and develop practical, evidence-based recommendations.
 
 
+
+## Professional Highlights
+
+Selected highlights from my professional experience in telecommunications.
+
+<p align="center">
+  <img src="./assets/professional-highlights.svg" alt="Professional experience and business impact highlights" width="100%">
+</p>
+
+
+
 Curious to see my journey? 💬 Check out my [LinkedIn/mmarquess](https://www.linkedin.com/in/mmarquess/)
 
 
