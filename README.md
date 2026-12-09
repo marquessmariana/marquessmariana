@@ -26,6 +26,14 @@ Selected highlights from my professional experience in telecommunications.
 
 
 
+## Areas of Expertise
+
+<p align="center">
+  <img src="./assets/areas-of-expertise.svg" alt="Areas of Expertise" width="100%">
+</p>
+
+
+
 Curious to see my journey? 💬 Check out my [LinkedIn/mmarquess](https://www.linkedin.com/in/mmarquess/)
 
 
