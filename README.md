@@ -50,6 +50,12 @@ PROJECT 02
 
 -->
 
+## Technical Skills
+
+<p align="center">
+  <img src="./assets/technical-skills.svg" alt="Technical Skills" width="100%">
+</p>
+
 
 Curious to see my journey? 💬 Check out my [LinkedIn/mmarquess](https://www.linkedin.com/in/mmarquess/)
 
