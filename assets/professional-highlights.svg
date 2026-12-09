@@ -42,9 +42,11 @@
   <text class="label" x="145" y="232">Pharmacy Benefit</text>
   <text class="label" x="145" y="251">Cost Reduction</text>
 
-  <text class="number" x="450" y="202">3</text>
-  <text class="label" x="450" y="232">Customer Service</text>
-  <text class="label" x="450" y="251">Vendors Supported</text>
+
+<text class="number" x="450" y="202">3</text>
+<text class="label" x="450" y="232">Outsourced Customer Service</text>
+<text class="label" x="450" y="251">Providers Monitored</text>
+
 
   <text class="number" x="755" y="202">4</text>
   <text class="label" x="755" y="232">Business Areas</text>
