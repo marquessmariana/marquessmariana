@@ -1,0 +1,75 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510">
+
+  <style>
+    .number {
+      font-family: Georgia, serif;
+      font-size: 32px;
+      fill: #C5A572;
+    }
+    .heading {
+      font-family: Georgia, serif;
+      font-size: 23px;
+      font-weight: bold;
+      fill: #142B3B;
+    }
+    .skill {
+      font-family: Arial, sans-serif;
+      font-size: 17px;
+      fill: #142B3B;
+    }
+  </style>
+
+  <!-- Card 01 -->
+  <g transform="translate(0,0)">
+    <rect width="440" height="245" rx="8" fill="#F5F5F0"/>
+    <path d="M8 0 H432 Q440 0 440 8 H0 Q0 0 8 0" fill="#142B3B"/>
+    <text class="number" x="25" y="49">01</text>
+    <text class="heading" x="25" y="85">Customer &amp; Marketing</text>
+    <line x1="25" y1="102" x2="415" y2="102" stroke="#286B70"/>
+    <text class="skill" x="25" y="132">Customer Segmentation</text>
+    <text class="skill" x="25" y="160">Churn &amp; Retention Analysis</text>
+    <text class="skill" x="25" y="188">Customer Behaviour Analysis</text>
+    <text class="skill" x="25" y="216">Upselling &amp; Cross-selling</text>
+  </g>
+
+  <!-- Card 02 -->
+  <g transform="translate(460,0)">
+    <rect width="440" height="245" rx="8" fill="#F5F5F0"/>
+    <path d="M8 0 H432 Q440 0 440 8 H0 Q0 0 8 0" fill="#142B3B"/>
+    <text class="number" x="25" y="49">02</text>
+    <text class="heading" x="25" y="85">Commercial &amp; Revenue</text>
+    <line x1="25" y1="102" x2="415" y2="102" stroke="#286B70"/>
+    <text class="skill" x="25" y="132">Revenue &amp; ARPU Analysis</text>
+    <text class="skill" x="25" y="160">Pricing Analysis</text>
+    <text class="skill" x="25" y="188">Budgeting &amp; Forecasting</text>
+    <text class="skill" x="25" y="216">Cost Optimisation</text>
+  </g>
+
+  <!-- Card 03 -->
+  <g transform="translate(0,265)">
+    <rect width="440" height="245" rx="8" fill="#F5F5F0"/>
+    <path d="M8 0 H432 Q440 0 440 8 H0 Q0 0 8 0" fill="#142B3B"/>
+    <text class="number" x="25" y="49">03</text>
+    <text class="heading" x="25" y="85">Operations &amp; Performance</text>
+    <line x1="25" y1="102" x2="415" y2="102" stroke="#286B70"/>
+    <text class="skill" x="25" y="132">Operational KPI Analysis</text>
+    <text class="skill" x="25" y="160">Vendor Performance Analytics</text>
+    <text class="skill" x="25" y="188">Contact Centre Analytics</text>
+    <text class="skill" x="25" y="216">Demand &amp; Capacity Planning</text>
+  </g>
+
+  <!-- Card 04 -->
+  <g transform="translate(460,265)">
+    <rect width="440" height="245" rx="8" fill="#F5F5F0"/>
+    <path d="M8 0 H432 Q440 0 440 8 H0 Q0 0 8 0" fill="#142B3B"/>
+    <text class="number" x="25" y="49">04</text>
+    <text class="heading" x="25" y="85">Business Intelligence</text>
+    <line x1="25" y1="102" x2="415" y2="102" stroke="#286B70"/>
+    <text class="skill" x="25" y="132">Dashboard Development</text>
+    <text class="skill" x="25" y="160">Management Reporting</text>
+    <text class="skill" x="25" y="188">Reporting Automation</text>
+    <text class="skill" x="25" y="216">Data Visualisation</text>
+  </g>
+
+</svg>
