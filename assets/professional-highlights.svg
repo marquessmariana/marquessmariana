@@ -1,0 +1,53 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280">
+
+  <style>
+    .number {
+      font-family: Georgia, serif;
+      font-size: 34px;
+      font-weight: bold;
+      fill: #C5A572;
+      text-anchor: middle;
+    }
+    .label {
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      fill: #F5F5F0;
+      text-anchor: middle;
+    }
+  </style>
+
+  <g fill="#142B3B">
+    <rect x="0" y="0" width="290" height="135" rx="8"/>
+    <rect x="305" y="0" width="290" height="135" rx="8"/>
+    <rect x="610" y="0" width="290" height="135" rx="8"/>
+    <rect x="0" y="145" width="290" height="135" rx="8"/>
+    <rect x="305" y="145" width="290" height="135" rx="8"/>
+    <rect x="610" y="145" width="290" height="135" rx="8"/>
+  </g>
+
+  <text class="number" x="145" y="57">5 Years</text>
+  <text class="label" x="145" y="87">Professional Analytics</text>
+  <text class="label" x="145" y="106">Experience</text>
+
+  <text class="number" x="450" y="57">~6.7M</text>
+  <text class="label" x="450" y="87">Postpaid Customer</text>
+  <text class="label" x="450" y="106">Base Analysed</text>
+
+  <text class="number" x="755" y="57">~1.5M</text>
+  <text class="label" x="755" y="87">Residential TV Customer</text>
+  <text class="label" x="755" y="106">Base Analysed</text>
+
+  <text class="number" x="145" y="202">~15%</text>
+  <text class="label" x="145" y="232">Pharmacy Benefit</text>
+  <text class="label" x="145" y="251">Cost Reduction</text>
+
+  <text class="number" x="450" y="202">3</text>
+  <text class="label" x="450" y="232">Customer Service</text>
+  <text class="label" x="450" y="251">Vendors Supported</text>
+
+  <text class="number" x="755" y="202">4</text>
+  <text class="label" x="755" y="232">Business Areas</text>
+  <text class="label" x="755" y="251">Supported</text>
+
+</svg>
