@@ -1,10 +1,19 @@
-# 👩🏻‍💻 Mariana Marques
+<p align="center">
+  <img src="./Mariana Marques_ Data & Business Intelligence.png" alt="Mariana Marques | Data & Business Intelligence" width="100%">
+</p>
 
-**`Data Analyst`**
 
-I’m Mariana a Data Analyst based in Dublin, passionate about turning data into clear, actionable insights. I’m refreshing and strengthening my Python, SQL, and analytical skills to tackle real-world problems and deliver meaningful results.
 
-I enjoy exploring datasets, building projects from scratch, and creating analyses that help guide smarter business decisions. My goal is to combine technical skills with practical problem-solving to transform data into value.
+## About Me
+
+I am a Data & Business Intelligence professional based in Dublin, Ireland, with five years of experience in telecommunications analytics across marketing, customer intelligence, operations and HR.
+
+My background in Business Administration and my MBA in Quality Management and Process Engineering shape the way I approach analytics: understanding the business problem first, asking the right questions and using data to support better decisions.
+
+My professional experience spans customer retention, revenue analysis, forecasting, performance monitoring, cost optimisation and reporting automation.
+
+Through my current projects, I bring together this business experience and technical skills in SQL, Python, Power BI and Excel to explore real-world challenges, identify opportunities and develop practical, evidence-based recommendations.
+
 
 Curious to see my journey? 💬 Check out my [LinkedIn/mmarquess](https://www.linkedin.com/in/mmarquess/)
 
