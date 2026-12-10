@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./Mariana Marques_ Data & Business Intelligence.png" alt="Mariana Marques | Data & Business Intelligence" width="100%">
+  <img src="./banner-github-mariana.png" alt="Mariana Marques | Data & Business Intelligence" width="100%">
 </p>
 
 
